@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore StartupOS, a free business knowledge hub with business definitions, learning roadmaps, career profiles, case studies, and practical guides.">
+<meta name="theme-color" content="#5145df"><title>StartupOS — Business Knowledge Hub</title>
+<link rel="stylesheet" href="styles.css">
+<script src="data.js" defer></script><script src="career-data.js" defer></script><script src="book-data.js" defer></script><script src="expanded.js" defer></script><script src="reader.js" defer></script><script src="app.js" defer></script>
+<link rel="icon" type="image/png" href="favicon.png">
+<script src="hero-orbit.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<aside class="sidebar" id="sidebar" aria-label="Main navigation">
+<a class="brand" href="#home"><span class="brandmark"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 23V12l7-4v11l7-4V6l8-4v16l-15 9z" fill="white"/><path d="m19 15 8-5v8l-8 5z" fill="#bcb5ff"/></svg></span>StartupOS</a>
+<div class="nav-label">Explore</div><nav id="navigation"></nav>
+<div class="nav-label">Library</div><nav id="library-nav"></nav>
+<div class="side-bottom"><span class="status-dot"></span> Open learning library</div>
+</aside>
+<div class="workspace">
+<header class="topbar"><div class="top-left"><button id="menu-toggle" class="icon-btn mobile-menu" aria-label="Open navigation" aria-expanded="false"></button><div class="breadcrumb" id="breadcrumb">Explore / <b>Home</b></div></div>
+<button class="settings-btn" id="settings-open" aria-haspopup="dialog"><span id="settings-icon"></span> <span>Appearance</span></button></header>
+<main id="main" tabindex="-1"><section class="hero"><div class="hero-copy"><div class="eyebrow">BUSINESS KNOWLEDGE HUB</div><h1>StartupOS — Business Knowledge Hub</h1><p>Explore business concepts, careers, learning roadmaps, case studies, and practical guides for starting and running a business.</p></div></section><section><h2>Explore the library</h2><p>Browse the business dictionary, career paths, common mistakes, tools and templates. Enable JavaScript to search and read the full library.</p></section></main>
+<footer>StartupOS <span>Business knowledge, made accessible.</span><a href="#sources">Sources &amp; licenses</a></footer>
+</div></div>
+<div id="scrim" hidden></div>
+<dialog id="settings-dialog" aria-labelledby="settings-title">
+<div class="dialog-head"><h2 id="settings-title">Appearance</h2><button class="icon-btn close-dialog" aria-label="Close appearance">×</button></div>
+<p class="muted">Personalize your reading experience. Settings are saved on this device when storage is available.</p>
+<fieldset><legend>Theme</legend><div class="theme-options">
+<button data-theme-choice="light"><i class="swatch light"></i>Light</button>
+<button data-theme-choice="gray"><i class="swatch gray"></i>Grey</button>
+<button data-theme-choice="dark"><i class="swatch dark"></i>Dark</button>
+<button data-theme-choice="system"><i class="swatch system"></i>System</button></div></fieldset>
+<fieldset><legend>Accent</legend><div class="accent-options">
+<button data-accent="violet">Violet</button><button data-accent="blue">Blue</button><button data-accent="teal">Teal</button></div></fieldset>
+<label class="setting-line" for="font-choice">Reading font</label><select id="font-choice"><option value="system">System sans</option><option value="serif">Serif</option><option value="mono">Monospace</option></select>
+<label class="setting-line" for="text-size">Text size</label><select id="text-size"><option value="normal">Standard</option><option value="large">Large</option><option value="small">Compact</option></select>
+<label class="setting-line check"><input type="checkbox" id="reduce-motion"> Reduce motion</label>
+<button id="reset-settings" class="secondary">Reset appearance</button>
+</dialog>
+<dialog id="article-dialog" aria-labelledby="article-title"><div class="dialog-head"><span class="nav-label">Library entry</span><button class="icon-btn close-dialog" aria-label="Close entry">×</button></div><div id="article-body"></div></dialog>
+<noscript><p class="noscript">Please enable JavaScript to browse and search the StartupOS library.</p></noscript>
+</body></html>
